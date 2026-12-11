@@ -17,8 +17,10 @@ wrapper binaries for the companion repositories into `~/.local/bin/`:
 
 ```sh
 # without authentication
+#
 sh -c "$(curl -fsLS get.chezmoi.io)" -- -b ~/.local/bin init --apply https://github.com/RalfBeckesch/dotfiles.git
 # with your configured github keys and configuration (ssh)
+#
 sh -c "$(curl -fsLS get.chezmoi.io)" -- -b ~/.local/bin init --apply git@github.com/RalfBeckesch/dotfiles.git
 ```
 
